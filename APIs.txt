@@ -1,0 +1,25 @@
+Pull data from web services
+An API (Application Programming Interface) is like a waiter at a restaurant.
+You tell it what you want, and it brings you the data.
+
+But APIs do more than just fetch information. They’re the bridges that connect your
+ code to other systems. With APIs, you can:
+- Pull customer data from your CRM (Salesforce, HubSpot)
+- Get order information from Shopify or WooCommerce
+- Send messages through Slack or email services
+- Use AI models from OpenAI or Anthropic
+
+In the context of AI, APIs are essential.
+They let you connect AI capabilities to real business data and systems.
+
+What is JSON?
+ JSON (JavaScript Object Notation) is just a way to structure data, similar to CSV or Excel files. While CSV stores data in rows and columns, JSON uses key-value pairs like Python dictionaries.
+
+
+How it works:-
+- You send a request to the API’s URL with parameters (like coordinates)
+- The API processes your request and finds the data
+- You receive JSON data back with the information
+- You extract the specific parts you need
+- The pattern is always the same: connect to an API, send requests, get data back, use it in your code.
+APIs are how modern software talks to each other.

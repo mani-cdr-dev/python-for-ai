@@ -100,7 +100,6 @@ Introduced in Python 3.7, @dataclass automatically generates __init__, __repr__,
 @dataclass
 class Student:
     name:str
-
     rollno:int
     grade:str = "A" #Default
 

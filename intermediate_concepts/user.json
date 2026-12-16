@@ -1,0 +1,11 @@
+{
+    "name": "manii",
+    "skills": [
+        "Python",
+        "Java",
+        "MERN",
+        "AI"
+    ],
+    "age": 19,
+    "active": true
+}
